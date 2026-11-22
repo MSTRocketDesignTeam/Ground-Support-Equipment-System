@@ -4136,16 +4136,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 44.45) (xy 74.93 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ab805b8-5802-4cc4-b169-1b9efe65e25f")
-	)
-	(wire
-		(pts
 			(xy 198.12 60.96) (xy 212.09 60.96)
 		)
 		(stroke
@@ -4306,7 +4296,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 44.45) (xy 62.23 44.45)
+			(xy 62.23 44.45) (xy 81.28 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4356,7 +4346,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 29.21) (xy 67.31 29.21)
+			(xy 52.07 29.21) (xy 96.52 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4776,7 +4766,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 36.83) (xy 67.31 36.83)
+			(xy 54.61 36.83) (xy 93.98 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4933,16 +4923,6 @@
 			(type default)
 		)
 		(uuid "6fadc24d-a142-4b4c-a465-9d5fd5fbcbbb")
-	)
-	(wire
-		(pts
-			(xy 81.28 52.07) (xy 74.93 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "707629f7-5e58-431d-bb0a-bdbd05557b32")
 	)
 	(wire
 		(pts
@@ -5256,16 +5236,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 29.21) (xy 74.93 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a803f13f-5f95-4013-a941-d91e66328c95")
-	)
-	(wire
-		(pts
 			(xy 186.69 36.83) (xy 177.8 36.83)
 		)
 		(stroke
@@ -5466,16 +5436,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 36.83) (xy 93.98 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9e4e71d-f004-4133-965d-16624caf3cf2")
-	)
-	(wire
-		(pts
 			(xy 212.09 60.96) (xy 212.09 66.04)
 		)
 		(stroke
@@ -5626,7 +5586,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 52.07) (xy 60.96 52.07)
+			(xy 60.96 52.07) (xy 81.28 52.07)
 		)
 		(stroke
 			(width 0)
@@ -5773,6 +5733,46 @@
 			(type default)
 		)
 		(uuid "ffca97da-b464-45c8-8fdf-ba07fe401ead")
+	)
+	(label "TD-"
+		(at 73.66 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28c3f4e0-ed87-4995-b8a4-98ab30a2679f")
+	)
+	(label "RD-"
+		(at 69.85 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85513933-e049-4788-a46b-7c515f7789c7")
+	)
+	(label "TD+"
+		(at 74.93 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ed26355-8258-4307-90ce-91e7cbf80886")
+	)
+	(label "RD+"
+		(at 69.85 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99dda0f0-45b0-4bb7-ae69-9d5838512917")
 	)
 	(global_label "PMODE2"
 		(shape input)
@@ -6623,91 +6623,6 @@
 			(project "GSECPM"
 				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 71.12 44.45 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0f8aa803-dc1d-4110-9a38-710227f3890a")
-		(property "Reference" "R24"
-			(at 69.85 41.91 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 69.088 47.244 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.12 46.228 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 71.12 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 71.12 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM06J000CT/22461307"
-			(at 71.12 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "$0.10"
-			(at 71.12 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7689016c-d7c9-4432-9562-47da5e00bdb3")
-		)
-		(pin "2"
-			(uuid "02dc9874-e07a-4d23-94e2-bd8b2206cb8a")
-		)
-		(instances
-			(project "GSECPM"
-				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
-					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -8002,91 +7917,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 71.12 52.07 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8331efaf-680f-49fe-be3f-6dd0bb897350")
-		(property "Reference" "R25"
-			(at 69.85 49.53 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 69.088 54.864 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.12 53.848 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 71.12 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 71.12 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM06J000CT/22461307"
-			(at 71.12 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "$0.10"
-			(at 71.12 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5eaa25f9-fa90-4041-be05-c9d8915edc05")
-		)
-		(pin "2"
-			(uuid "d9ea8b44-68ab-4bf6-a4af-c09217820a8e")
-		)
-		(instances
-			(project "GSECPM"
-				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 114.3 102.87 0)
 		(unit 1)
@@ -8212,91 +8042,6 @@
 			(project "GSECPM"
 				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 71.12 36.83 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a93dfb70-e2b7-4460-87ff-2398ed100dcc")
-		(property "Reference" "R23"
-			(at 69.85 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 69.088 39.624 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.12 38.608 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 71.12 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 71.12 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM06J000CT/22461307"
-			(at 71.12 36.83 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "$0.10"
-			(at 71.12 36.83 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d791021c-6a76-42a2-951e-769497c6fcd7")
-		)
-		(pin "2"
-			(uuid "5b4d1612-3f9a-4a0a-a08b-ac8e40f8bbd6")
-		)
-		(instances
-			(project "GSECPM"
-				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -8518,91 +8263,6 @@
 			(project "GSECPM"
 				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
 					(reference "DNP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 71.12 29.21 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b82c806e-8897-40ae-9491-ddf646dd83b9")
-		(property "Reference" "R5"
-			(at 69.85 26.67 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 69.088 32.004 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.12 30.988 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 71.12 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 71.12 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM06J000CT/22461307"
-			(at 71.12 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "$0.10"
-			(at 71.12 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "48242423-e1a2-43b1-a6c2-83af269e949d")
-		)
-		(pin "2"
-			(uuid "b929dccd-4f9f-4e2b-9a07-e8f6ea81781a")
-		)
-		(instances
-			(project "GSECPM"
-				(path "/03409c33-60c4-4fcd-8521-73191969e03b/df75ddd3-8750-4f12-b2f2-4cd40f9a8424"
-					(reference "R5")
 					(unit 1)
 				)
 			)

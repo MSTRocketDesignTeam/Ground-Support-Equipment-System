@@ -58,12 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "starved_thermal|77179999|167539999|c544989f-8d16-489c-b41b-92b4d9a3b87e|2d5bad15-d999-4516-9119-1b68530a85aa|F.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
