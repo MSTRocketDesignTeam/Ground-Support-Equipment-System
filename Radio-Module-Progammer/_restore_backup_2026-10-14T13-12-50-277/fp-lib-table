@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "footprints") (type "KiCad") (uri "C:/RocketStuffs/Ground-Support-Equipment-System/Radio-Module-Progammer/Radio-Module-Symbol/KiCADv6/KiCADv6/footprints.pretty") (options "") (descr ""))
+)
